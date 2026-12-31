@@ -1,4 +1,4 @@
-# HORIZON-TRAVELS
+# ORBIT AFRICA HORIZON
 
 The Asset: A public-facing website for the travel agency
 
