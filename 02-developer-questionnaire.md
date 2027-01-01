@@ -9,5 +9,6 @@
 | vii. | Will there be  a Privacy Policy link beside every form? |
 | viii. | Will there be an unticked marketing consent checkbox? |
 | ix. | Will there be a cookie banner that waits for user consent before loading analytics/tracking pixels? |
+| x. | How often are plugins/themes updated
 
 
